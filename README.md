@@ -1,0 +1,2 @@
+# alo_milliy_taomlari
+Alo_milliy_taomlari
